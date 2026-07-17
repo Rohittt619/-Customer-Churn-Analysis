@@ -1,6 +1,6 @@
 # 📉 Customer Churn Analysis
 
-> Predicting which customers are likely to leave — using Exploratory Data Analysis, visualizations, and Machine Learning in Python.
+> Predicting which customers are likely to leave — using Exploratory Data Analysis, visualizations, and Machine Learning in python.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2.0-150458?logo=pandas&logoColor=white)
